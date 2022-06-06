@@ -10,9 +10,11 @@ All custom skins can be found in [Skins](https://github.com/zeroruka/GI_Assets/t
 ## Getting Started
 You can use the skins from this repo directly, or create your own skins.
 
-### Using Skins
-See
+### Injecting Skins
+See [Using Special K](https://github.com/zeroruka/GI_Assets/wiki/Using-Special-K)
 
-### Editing Skins
-See
+### Creating Skins
+See [Creating Skins](https://github.com/zeroruka/GI_Assets/wiki/Creating-Skins)
 
+## Contributing
+Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
