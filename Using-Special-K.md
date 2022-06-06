@@ -9,7 +9,7 @@
 >![enter image description here](https://i.imgur.com/gkqZibH_d.webp?maxwidth=760&fidelity=grand)
 7. Now you can make skins or use skins provided in this repository
 
-   See Making Skins
+   **See [Making Skins](https://github.com/zeroruka/GI_Assets/wiki/Creating-Skins)**
 
 # Injecting skins
 
