@@ -1,7 +1,7 @@
 # Setting up SpecialK
 
 1. Download SpecialK Global Injector (SKIF) [here](https://wiki.special-k.info/SpecialK/Global)
-2. Run SpecialK as admin (***Important***)
+2. **Run SpecialK as admin**
 3. Add Genshin to Game Library
 4. Start Genshin from SpecialK launcher *(note: it might take a few tries to successfully inject SpecialK)*
 5. Press ctrl + shift + backspace to open SpecialK menu
