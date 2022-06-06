@@ -25,6 +25,6 @@
 *  SpecialK automatically replaces textures, therefore teleporting to a waypoint does not affect modded textures.
 
 # Known Issues
-* Newer versions of SK is known to cause white screen even after changing to 'Strip'
+* Newer versions of SK are known to cause a white screen even after changing to 'Strip'
 
-Fix: Go to `This PC\Documents\My Mods\SpecialK\Profiles\GenshinImpact.exe\` and find SpecialK.ini. After that, change useflipdiscard to false
+Fix: Go to `This PC\Documents\My Mods\SpecialK\Profiles\GenshinImpact.exe\` and find SpecialK.ini. After that, change UseFlipDiscard to false
