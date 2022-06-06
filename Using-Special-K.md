@@ -3,9 +3,9 @@
 1. Download SpecialK Global Injector (SKIF) [here](https://wiki.special-k.info/SpecialK/Global)
 2. Run SpecialK as admin (***Important***)
 3. Add Genshin to Game Library
-4. Start Genshin from SpecialK launcher *(note: it might take a few tries to succesfully inject SpecialK)*
+4. Start Genshin from SpecialK launcher *(note: it might take a few tries to successfully inject SpecialK)*
 5. Press ctrl + shift + backspace to open SpecialK menu
-6. Change sRGB bypass from Passthrough to Strip *(note: see [Known Issues](Know Issues) if this has no effects)*
+6. Change sRGB bypass from Passthrough to Strip *(note: see [Known Issues](https://github.com/zeroruka/GI_Assets/wiki/Using-Special-K#known-issues) if this has no effects)*
 >![enter image description here](https://i.imgur.com/gkqZibH_d.webp?maxwidth=760&fidelity=grand)
 7. Now you can make skins or use skins provided in this repository
 
