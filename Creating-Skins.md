@@ -15,6 +15,8 @@ Since SpecialK uses .dds format, we will use "Paint .NET" for this tutorial.
 >![](https://i.imgur.com/PoAJhv9_d.webp?maxwidth=760&fidelity=grand)
 
 4. In the Live Texture view, select any texture that you want to dump and press "Dump Texture to Disk"
+
+>![](https://cdn.discordapp.com/attachments/979785490918154290/984077551901241344/IMG_20220608_205236.png)
 5. Dumped textures can be found in `This PC\Documents\My Mods\SpecialK\Profiles\GenshinImpact.exe\SK_Res\dump\textures\GenshinImpact.exe\` folder
 
 >![](https://i.imgur.com/ZJteWPh_d.webp?maxwidth=760&fidelity=grand)
