@@ -17,7 +17,7 @@ See [Using Special K](https://github.com/zeroruka/GI_Assets/wiki/Using-Special-K
 See [Creating Skins](https://github.com/zeroruka/GI_Assets/wiki/Creating-Skins)
 
 ### Modifying Shaders/Renderer
-Fun stuff here lol
+Fun stuff [here](https://github.com/zeroruka/GI_Assets/wiki/Modifying-Shaders-Renderer) lol
 
 Still testing
 ## Contributing
