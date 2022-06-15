@@ -21,4 +21,4 @@ Fun stuff [here](https://github.com/zeroruka/GI_Assets/wiki/Modifying-Shaders-Re
 
 Still testing
 ## Contributing
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+Pull requests are welcome. For major changes, please open an issue or contact me via discord @zeroruka#0001 first to discuss what you would like to change.
