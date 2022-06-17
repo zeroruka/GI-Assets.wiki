@@ -15,4 +15,4 @@ Effect:
 
 # Removing Character Outlines
 
-todo
+![](https://i.imgur.com/2fXjmpk_d.webp?maxwidth=760&fidelity=grand)
