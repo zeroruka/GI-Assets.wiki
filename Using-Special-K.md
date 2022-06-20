@@ -14,7 +14,7 @@
 # Injecting skins
 
 1. Go to `This PC\Documents\My Mods\SpecialK\Profiles\GenshinImpact.exe\SK_Res\inject\textures\` folder. Create the folder if it doesn't exist
-2. Place all skins into the folder above as shown below **(skins should be in .dds format, and name should not be changed)**
+2. Place all skins into the folder above as shown below **(skins should be in .dds format, and name must not be changed)**
 
 >![](https://i.imgur.com/420ECId.png)
 
