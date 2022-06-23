@@ -1,5 +1,5 @@
 # GI Assets
-A collection of Genshin Character Model & Texture files for modding.
+A collection of Anime Game Character Model & Texture files for modding.
 
 
 ## Introduction
