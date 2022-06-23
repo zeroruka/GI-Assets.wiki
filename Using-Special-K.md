@@ -20,10 +20,6 @@
 
 3. Start Genshin through SKIF and your skins should be automatically injected into the game
 
-# Important Notes
-*  SpecialK can be loaded simultaneously with Melon. There should be no conflicts.
-*  SpecialK automatically replaces textures, therefore teleporting to a waypoint does not affect modded textures.
-
 # Known Issues
 * Newer versions of SK are known to cause a white screen even after changing to 'Strip'
 
