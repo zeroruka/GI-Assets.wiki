@@ -1,5 +1,5 @@
 
-Since SpecialK uses .dds format, we will use "Paint .NET" for this tutorial. 
+Since SpecialK uses .dds format, we will use "Paint .NET" for this guide. You can choose to use any other photo editing software, but this guide won't cover it.
 # Setting up Paint.NET
 1. Download Paint .NET [here](https://www.dotpdn.com/files/paint.net.4.3.10.install.anycpu.web.zip)
 2. Download and install the following plugins: [DDS File Type Plus](https://forums.getpaint.net/topic/111731-dds-filetype-plus-04-11-2022/) and [Modify Channels](https://forums.getpaint.net/topic/110805-modify-channels-v111-2022-03-07/)
