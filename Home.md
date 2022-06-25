@@ -4,7 +4,7 @@ A collection of Anime Game Character Model & Texture files for modding.
 **DISCLAIMER: Using mods in this repo on official Genshin servers is very likely to get you banned. I do not recommend or condone the use of these scripts and programs on official servers, and if you do use it on official servers I take no responsibility for any consequences as a result.**
 
 ## Introduction
-All character models and textures can be found in [Models with textures/Characters](https://github.com/zeroruka/GI_Assets/tree/main/Models%20with%20textures/Characters) folder
+All character models and textures can be found in [Models with textures/Characters](main/Models%20with%20textures/Characters) folder
 
 All mods can be found in [Mods](https://github.com/zeroruka/GI_Assets/tree/main/Mods/) folder
 
@@ -12,13 +12,13 @@ All mods can be found in [Mods](https://github.com/zeroruka/GI_Assets/tree/main/
 You can use the skins from this repo directly, or create your own skins.
 
 ### Injecting Skins
-See [Using Special K](https://github.com/zeroruka/GI_Assets/wiki/Using-Special-K)
+See [Using Special K](Using-Special-K)
 
 ### Creating Skins
-See [Creating Skins](https://github.com/zeroruka/GI_Assets/wiki/Creating-Skins)
+See [Creating Skins](Creating-Skins)
 
 ### Modifying Shaders/Renderer
-See [here](https://github.com/zeroruka/GI_Assets/wiki/Modifying-Shaders-Renderer)
+See [here](Modifying-Shaders-Renderer)
 
 ### Using 3DMigoto for model mods
 See [GI-Model-Importer](https://github.com/SilentNightSound/GI-Model-Importer)
