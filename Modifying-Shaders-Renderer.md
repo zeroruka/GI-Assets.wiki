@@ -4,19 +4,23 @@ Some cool stuff could be done by modifying the shaders using SK, including remov
 
 You need to create a file named "d3d11_shaders.ini" under ` This PC\Documents\My Mods\SpecialK\Profiles\GenshinImpact.exe\ `. Press "Restore FULL Shader State" in SK Render Mod Tools to apply the changes.
 
-Input the following code into d3d11_shaders.ini for the effects you want:
+Paste the following into d3d11_shaders.ini
+
+```
+[DrawState.Pixel]
+```
 
 ## Removing Skirts
 This is not perfect and not all characters' skirts can be removed
+Paste the code below under [DrawState.Pixel] category
 ```
-[DrawState.Pixel]
 8d957028=Disable
-a24e5888=Disable
+a24e5888=Disable 
 ```
 
 ## Removing UI
+Paste the code below under [DrawState.Pixel] category
 ```
-[DrawState.Pixel]
 0d182ab9=Disable
 0f585b2c=Disable
 121c883b=Disable
