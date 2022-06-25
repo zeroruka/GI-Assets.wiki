@@ -18,9 +18,11 @@ Since SpecialK uses .dds format, we will use "Paint .NET" for this guide. You ca
 4. In the Live Texture view, select any texture that you want to dump and press "Dump Texture to Disk"
 
 >![](https://cdn.discordapp.com/attachments/979785490918154290/984077551901241344/IMG_20220608_205236.png)
+
 5. Dumped textures can be found in `This PC\Documents\My Mods\SpecialK\Profiles\GenshinImpact.exe\SK_Res\dump\textures\GenshinImpact.exe\` folder
 
 >![](https://i.imgur.com/ZJteWPh_d.webp?maxwidth=760&fidelity=grand)
+
 6. Text file contains information about the .dds file such as its format
 
 # Editing Textures
@@ -45,10 +47,10 @@ Character textures can be classified as diffuse and lightmap. Diffuse textures a
 2. Copy the diffuse texture and paste it into a new layer in lightmap _(this is optional and only meant for you more easily see the corresponding lightmap textures)_
 3. Modify the diffuse texture to your liking
 
-   Note: Alpha can also be inverted on this texture to reveal more details. Use same method as mentioned above
+   Note: Alpha can also be inverted on this texture to reveal more details. Use the same method as mentioned above
 4. After editing the texture, if you pasted the diffuse texture into lightmap, delete the diffuse layer first then export the texture.
 5. Export the texture in `BC7 (Linear, DX 11+)` format and remove "Compressed_" from the file name
 
    **Make sure to turn on 'Generate Mip Map'**
 
-## See [Injecting Skins](https://github.com/zeroruka/GI_Assets/wiki/Using-Special-K#injecting-skins) to import the skins you have made
+## See [Injecting Skins](Using-Special-K#injecting-skins) to import the skins you have made
