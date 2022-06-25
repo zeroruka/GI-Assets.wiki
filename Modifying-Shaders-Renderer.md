@@ -14,8 +14,8 @@ Paste the following into d3d11_shaders.ini
 This is not perfect and not all characters' skirts can be removed
 Paste the code below under [DrawState.Pixel] category
 ```
-8d957028=Disable
-a24e5888=Disable 
+a0cd9f5e=Disable
+dcfdda1b=Disable 
 ```
 
 ## Removing UI
@@ -88,5 +88,7 @@ f16d7c38=Disable
 f83a9bfe=Disable
 ```
 ## Removing Character Outlines
-
-![](https://i.imgur.com/2fXjmpk_d.webp?maxwidth=760&fidelity=grand)
+Paste the code below under [DrawState.Pixel] category
+```
+a0cd9f5e=Disable
+```
