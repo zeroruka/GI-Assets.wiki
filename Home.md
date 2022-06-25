@@ -6,7 +6,7 @@ A collection of Anime Game Character Model & Texture files for modding.
 ## Introduction
 All character models and textures can be found in [Models with textures/Characters](../tree/main/Models%20with%20textures/Characters) folder
 
-All mods can be found in [Mods](https://github.com/zeroruka/GI_Assets/tree/main/Mods/) folder
+All mods can be found in [Mods](../tree/main/Mods/) folder
 
 ## Getting Started
 You can use the skins from this repo directly, or create your own skins.
