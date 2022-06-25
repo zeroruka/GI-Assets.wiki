@@ -4,7 +4,7 @@ A collection of Anime Game Character Model & Texture files for modding.
 **DISCLAIMER: Using mods in this repo on official Genshin servers is very likely to get you banned. I do not recommend or condone the use of these scripts and programs on official servers, and if you do use it on official servers I take no responsibility for any consequences as a result.**
 
 ## Introduction
-All character models and textures can be found in [Models with textures/Characters](../main/Models%20with%20textures/Characters) folder
+All character models and textures can be found in [Models with textures/Characters](../tree/main/Models%20with%20textures/Characters) folder
 
 All mods can be found in [Mods](https://github.com/zeroruka/GI_Assets/tree/main/Mods/) folder
 
