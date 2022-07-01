@@ -14,6 +14,7 @@ Create a file named "d3d11_shaders_skirt.ini" under ` This PC\Documents\My Mods\
 247609d5=Disable
 a0cd9f5e=Disable
 dcfdda1b=Disable
+a24e5888=Disable
 8d957028=Disable
 ```
 
@@ -70,7 +71,6 @@ ecdd7207=Disable
 79ee5b80=Disable
 880f519e=Disable
 a119b686=Disable
-a24e5888=Disable
 a2f7d3f3=Disable
 a53fa7d8=Disable
 a6e66de7=Disable
