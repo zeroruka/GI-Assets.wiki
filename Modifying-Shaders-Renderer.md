@@ -14,7 +14,7 @@ Create a file named "d3d11_shaders_skirt.ini" under ` This PC\Documents\My Mods\
 247609d5=Disable
 a0cd9f5e=Disable
 dcfdda1b=Disable
-
+8d957028=Disable
 ```
 
 Add `Shift+F4=D3D11.ShaderMods.ToggleConfig d3d11_shaders_skirt.ini` into SpecialK.ini under [Macro.HUDToggle] category like below. You can change the keybind to whatever you like.
@@ -69,7 +69,6 @@ ecdd7207=Disable
 79a9c9e5=Disable
 79ee5b80=Disable
 880f519e=Disable
-8d957028=Disable
 a119b686=Disable
 a24e5888=Disable
 a2f7d3f3=Disable
